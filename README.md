@@ -68,3 +68,17 @@ Jupyter is an ipython notebook where you can run blocks of code and see results 
 `> jupyter notebook`
 
 A browser window will appear showing the contents of the current directory.  Click on the file called "P1.ipynb".  Another browser window will appear displaying the notebook.  Follow the instructions in the notebook to complete the project.  
+
+---
+
+## Course Attribution
+
+This repository was created as part of the **Udacity Self-Driving Car Nanodegree** coursework.
+Some project structure, assets, instructions, and simulator/starter components may come from Udacity course materials.
+
+What is original here is my implementation/work completed for the project tasks.
+
+## Educational Use Note
+
+This project is shared as a portfolio/learning artifact.
+If you are currently enrolled in a course using similar assignments, follow your course honor code and submission rules.
